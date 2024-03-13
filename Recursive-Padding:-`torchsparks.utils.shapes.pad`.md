@@ -1,9 +1,3 @@
-Welcome to the `torchsparks` wiki! This repository is a collection including useful `pytorch` tools in pure Python. 
-
-## Tools 
-
-### Recursive Padding: `torchsparks.utils.shapes.pad`
-
 When writing the `collate_fn` for your `DataLoader`, you must be quite annoyed with padding the data to a fixed size. It's an error-prone and tedious task. Although `torch.nn.utils.rnn.pad_sequence` can help with tensor padding, it only accepts a `typing.List[torch.Tensor]`, which doesn't meet our requirements. 
 
 Just imagine how troublesome it would be if we had tensors representing object features with varying lengths and different numbers of objects per frame, and we needed to pad them together. You would need to truncate or pad the data as necessary. 
